@@ -1,0 +1,16 @@
+# Локальное окружение и секреты
+.venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Сгенерированные индексы и кэши
+index/
+__pycache__/
+*.py[cod]
+
+# Временные файлы локальных проверок
+.browser-*/
+.screenshot-deps/
+.pytest_cache/

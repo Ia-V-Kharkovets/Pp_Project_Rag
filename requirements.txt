@@ -1,0 +1,4 @@
+pypdf
+qdrant-client==1.20.0
+requests
+streamlit
