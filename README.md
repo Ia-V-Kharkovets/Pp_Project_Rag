@@ -46,7 +46,7 @@ python eval/run_eval.py pilot                      # контрольный на
 | `eval/run_eval.py` | автооценка + отчёт с колонкой для ручной оценки |
 | `scripts/get_progit.py` | нарезка Pro Git на три пилотных PDF |
 
-## Выводы прежнего пилота (26.09.2026, Ollama + ChromaDB)
+
 
 - qwen2.5 7B: 14/14, около 20 с на ответ на GTX 1660 SUPER 6 ГБ (21% слоёв на CPU).
 - qwen2.5 3B: 43%, выдумывает ответы на провокации (bisect, stash), поэтому не подходит.
